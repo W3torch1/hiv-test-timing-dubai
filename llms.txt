@@ -1,5 +1,5 @@
 # Which HIV test and when? (Dubai)
 > Free, private tool: enter the date of a possible HIV exposure and see which HIV test (RNA, 4th generation, rapid) can be used now and when each is conclusive. CDC window periods: RNA 10-33 days, 4th gen lab 18-45 days, rapid antibody 23-90 days. Under 72 hours: ask about PEP.
-- Tool: https://hiv-test-timing-dubai.vercel.app/
+- Tool: https://hiv-test-timing-dubai.pages.dev/
 - HIV test in Dubai: https://stdtest.clinic/hiv-test-dubai/
 - Reviewed by Dr. Kashif Nabi (DHA 00230363-003), STD TEST Clinic Dubai
